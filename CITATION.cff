@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite this repository."
+title: "Photoacoustic imaging simulator (2D)"
+type: software
+authors:
+  - family-names: "Alagappan"
+    given-names: "Gandhi"
+references:
+  - type: article
+    authors:
+      - family-names: "Alagappan"
+        given-names: "G."
+      - family-names: "Jingyi"
+        given-names: "W."
+      - family-names: "Zesheng"
+        given-names: "Z."
+      - family-names: "Olivo"
+        given-names: "M."
+    title: "Dark Field Photo-acoustics Imaging for Asian Skin"
+    journal: "IEEE Transactions on Medical Imaging"
+    status: submitted
+  - type: article
+    authors:
+      - family-names: "Alagappan"
+        given-names: "G."
+      - family-names: "Ann"
+        given-names: "L. S."
+      - family-names: "Yingzhi"
+        given-names: "X."
+      - family-names: "Li"
+        given-names: "Z. Liang"
+      - family-names: "Olivo"
+        given-names: "M."
+    title: "Synthetic Vascularized Digital Skin Phantoms"
+    journal: "Scientific Data"
+    status: submitted
